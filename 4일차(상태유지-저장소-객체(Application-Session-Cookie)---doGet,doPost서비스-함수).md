@@ -18,7 +18,7 @@ application / session / cookie / hidden input / querystring
 
 ### 1. Application 객체
 
-_Application 저장소 = 서블릿 컨텍스트(Context)_
+* Application 저장소 = 서블릿 컨텍스트(Context)
 
 서블릿 Context는 데이터 문맥을 이어갈 수 있는 저장소로 자원을 공유할 수 있다.
 
