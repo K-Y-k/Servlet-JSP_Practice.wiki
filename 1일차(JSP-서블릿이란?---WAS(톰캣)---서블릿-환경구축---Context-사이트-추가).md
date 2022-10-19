@@ -69,9 +69,9 @@ tomcat은 WAS + 웹 서버(웹 문서를 제공하는 서비스)
 
 ex) localhost:80/admin/index
 
-                     /dealer/...
+                     /dealer/
 
-                     /community/..
+                     /community/
 
 ​
 
@@ -88,9 +88,10 @@ tomcat폴더 -> conf 폴더 -> server.xml에서 연결 설정
 
 편집누르면 메모장에서
 
- <Host name = "locahost" appBase=" ..> 아래에
+ <Host name = "locahost" appBase=" > 아래에
 
      이걸 추가 ->   <Context path="하위경로명" docBase="하위경로를 두고싶은 폴더의 실제 경로" privileged="true"/>
+
 
   </Host>
 
