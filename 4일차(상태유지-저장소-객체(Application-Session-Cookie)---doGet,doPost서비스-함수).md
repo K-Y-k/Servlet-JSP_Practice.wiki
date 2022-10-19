@@ -18,13 +18,13 @@ application / session / cookie / hidden input / querystring
 
 ### 1. Application 객체
 
-> * Application 저장소 = 서블릿 컨텍스트(Context)
+> Application 저장소 = 서블릿 컨텍스트(Context)
 
 서블릿 Context는 데이터 문맥을 이어갈 수 있는 저장소로 자원을 공유할 수 있다.
 
 ​
 
-- 사용법
+> 사용법
 
 1-1) 객체 생성
 
@@ -48,7 +48,7 @@ String operate = (String)application.getAttribute("operator");
 
 ### 2. Session 객체
 
-- Application 객체와의 차이점
+> Application 객체와의 차이점
 
 Application은 전역으로 사용
 
@@ -62,7 +62,7 @@ ex) 엣지 브라우저에서 담은 데이터가 크로 브라우저로 들어�
 
 ​
 
-- 사용법
+> 사용법
 
 2-1) 객체 생성
 
@@ -82,7 +82,7 @@ String operate = (String)session.getAttribute("operator");
 
 ​
 
-- 웹 서버가 현재 사용자(Session)을 구분하는 방식
+> 웹 서버가 현재 사용자(Session)을 구분하는 방식
 
 사용자의 ID인 SID(Session ID)를 가지고 있어야 그 사용자의 공간에 넣을 수 있다.
 
@@ -98,7 +98,7 @@ String operate = (String)session.getAttribute("operator");
 
 ​
 
-- 세션 메소드
+> 세션 메소드
 
 void setAttribute(String name, Object value)
 
@@ -158,7 +158,7 @@ SID 브라우저를 가져가지만 클라이언트가 가져갈 수 있는 저�
 
 ​
 
-- 사용법
+> 사용법
 
 3-1) 쿠키 저장하기
 
@@ -182,13 +182,13 @@ if (cookies != null)                                                            
 
 ​
 
-- 단점
+> 단점
 
 무조건 반복문으로 찾아야 하는 비효율성 O(n) x x
 
 ​
 
-- 쿠키 옵션
+> 쿠키 옵션
 
 1. path 옵션
 
@@ -216,7 +216,7 @@ ex) valueCookie.setPath("/"); // 설정한 path의 valueCookie를 가져오라�
 
 ​
 
-- 쿠키 삭제하기
+> 쿠키 삭제하기
 
 1. 쿠기 MaxAge 옵션에서 0으로 설정(단 항상 소멸되는 방식은 그러니 해당 상황에 따른 조건문 지정)
 
