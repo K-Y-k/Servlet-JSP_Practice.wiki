@@ -1,4 +1,4 @@
-* JSP를 이용한 자바 웹 프로그래밍
+## * JSP를 이용한 자바 웹 프로그래밍
 
 지금까지 자바 웹 프로그래밍을 하기 위해 서블릿이라는 플랫폼을 사용하였고
 
@@ -6,7 +6,7 @@
 
 ​
 
-- JSP가 필요한 이유
+### - JSP가 필요한 이유
 
 ex) HTML 출력이 많인 결과 페이지
 
@@ -24,7 +24,7 @@ ex) HTML 출력이 많인 결과 페이지
 
 ​
 
-- 위를 극복한 JSP(Jasper)
+### - 위를 극복한 JSP(Jasper)
 
 .jsp형태로 저장하면 사용자가 해당 jsp가 요구할 때 출력할 수 있는 형태로 바꾸어준다.
 
@@ -50,7 +50,7 @@ JSP는 많은 출력에 용이하지만 복잡해지는 단점(스파게티 코�
 
 ​
 
-- JSP를 이용한 코드 블록 작성법 (JSP를 통한 서블릿 만들기)
+### - JSP를 이용한 코드 블록 작성법 (JSP를 통한 서블릿 만들기)
 
 <% // 출력하는 것이 아닌 서블릿 안에 자바 코드를 삽입 하고 싶을 때 사용
 
@@ -152,7 +152,7 @@ public final class calculator_jsp extends org.apache.jasper.runtime.HttpJspBase
 
 ​
 
-- JSP 코드 블록의 종류
+### - JSP 코드 블록의 종류
 
 - <%=     %> : 출력을 위한 코드 블록
 
@@ -178,7 +178,7 @@ ex) <%=x+y %>  == <% out.print(x+y); %>
 
 ​
 
-- JSP의 JDBC 드라이버 연결
+### - JSP의 JDBC 드라이버 연결
 
 원래 JDBC 프로젝트의 build path에서 데이터베이스의jdbc.jar파일을 설정했는데
 
@@ -196,7 +196,7 @@ ex) <%=x+y %>  == <% out.print(x+y); %>
 
 ​
 
-*  JSP 내장 객체란?
+## *  JSP 내장 객체란?
 
 JSP가 미리 만들어 놓은 내장 객체 변수
 
@@ -208,7 +208,7 @@ ex) <%
 
 ​
 
-- JSP가 미리 만들어 놓은 내장 객체들
+### - JSP가 미리 만들어 놓은 내장 객체들
 
  public void _jspService(final javax.servlet.http.HttpServletRequest request, final javax.servlet.http.HttpServletResponse response)
 
@@ -253,7 +253,7 @@ ex) <%
 
 ​
 
-* JSP MVC model
+## * JSP MVC model
 
 ex) 복잡해지는 스파게티 코드 블록
 
@@ -341,7 +341,7 @@ MVC model2 : 컨트롤러와 뷰가 물리적으로 분리된 방식
 
 ​
 
-* EL(Expression Language) 표기 언어
+## * EL(Expression Language) 표기 언어
 
 저장 객체에서 값을 추출해서 출력하는 표현식으로 JSP를 MVC 방식을 만들 때 주로 사용된다.
 
@@ -377,7 +377,7 @@ Map notice = new HashMap("title", "제목");
 
 req.setAttribute("n", notice);
 
--View
+- View
 
 <% ((Map)request.getAttribute("n")).get("title") %>
 
@@ -387,7 +387,7 @@ req.setAttribute("n", notice);
 
 ​
 
-- EL의 데이터 저장소 
+### - EL의 데이터 저장소 
 
 page < request < session < application
 
@@ -421,7 +421,7 @@ ex) ${param.result}   ​// 파라미터 값을 저장하고 있는 저장소
 
 ​
 
-- page와 pageContext()
+### - page와 pageContext()
 
 JSP는 결국 Jasper가 만드는 서블릿 클래스이고 사용자가 JSP 페이지를 요청하면 그 서블릿 클래스가 객체가 된다.  
 
@@ -449,7 +449,7 @@ page 불러온 서블릿 클래스 내에서 사용되는 상태 저장 변수
 
 ​
 
-- EL 연산자
+## - EL 연산자
 
 [] .
 
